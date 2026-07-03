@@ -25,6 +25,7 @@ I'm making a list of all the best free tools out there. Help me grow the list an
 
 * [Keen](https://keen.io/) - Ship user-facing metrics in an afternoon, not months   
 * [Fabric](https://get.fabric.io/) - A platform that helps your mobile team build better apps, understand your users, and grow your business.   
+* [GetAppNiche App Revenue Checker](https://getappniche.com/tools/app-revenue-checker) - Free iOS App Store revenue checker for estimating app revenue and exploring market demand.
 * [Mixpanel](https://mixpanel.com/) - User behavior analytics for product, marketing, and data teams.
 * [Segment](https://segment.com/) - Use Segment to collect, clean, and control your customer data.
 * [Hotjar](https://www.hotjar.com/) - See how visitors are really using your website, collect user feedback and turn more visitors into customers.
