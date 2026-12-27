@@ -179,6 +179,7 @@ I'm making a list of all the best free tools out there. Help me grow the list an
 
 * [Postify](https://postfity.com/) - Schedule posts for free to Instagram, Facebook, Twitter and more.  
 * [Buffer](https://buffer.com/) - Schedule posts, analyze performance, and manage all your social media accounts in one place.  
+* [Sofia](https://www.sofia-post.com/en) - Draft and schedule social posts via WhatsApp. Free for four posts per network per month.
 * [Quuu](https://www.quuu.co/) - Content scheduling, curation and recycling for your business on social media.  
 * [EmbedSocial](https://embedsocial.com/) - Increase conversions with social proof, in seconds. 
 * [Fomo](https://fomo.com/) - Social proof marketing platform.  
