@@ -107,6 +107,7 @@ I'm making a list of all the best free tools out there. Help me grow the list an
 * [Desygner](https://desygner.com/) - Desygner is a free online image editor (as of this writing) - that allows you to create and modify graphics for virtually any project under the sun. 
 * [BeFunky](https://www.befunky.com/) - BeFunky allows user to create professional-caliber graphic designs with simple modern templates using drag and drop tools.  
 * [Pixlr](https://pixlr.com/) - Pixlr’s free online image editor allows you to edit your photos with over 600 overlays, effects and borders.
+* [LobbyClip Photo Layout](https://www.lobbyclip.com/) - Combine two photos and download a PNG layout for free without an account; the separate AI video generator is paid.
 * [Pablo](https://pablo.buffer.com/) - Pablo is the child of Buffer and is a really simple graphical content editor for all your social media needs.
 * [Adcat](https://adcat.io/) - AdCat is a tool for getting the right-sized social media ad images. it prides itself on it's ability to post your graphical adds fast! with one click. 
 * [Marvel APP](https://marvelapp.com/) - Prototyping for websites, mobiles and other devices, in a friendly interface.
