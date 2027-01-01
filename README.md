@@ -111,6 +111,7 @@ I'm making a list of all the best free tools out there. Help me grow the list an
 * [Adcat](https://adcat.io/) - AdCat is a tool for getting the right-sized social media ad images. it prides itself on it's ability to post your graphical adds fast! with one click. 
 * [Marvel APP](https://marvelapp.com/) - Prototyping for websites, mobiles and other devices, in a friendly interface.
 * [PencilSheep] - A image editor with interface similar to Photoshop but free. Unfortunately it's no longer maintened.
+* [Feedvote](https://feedvote.app) - Free customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
 ## Bug tracking
 
